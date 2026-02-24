@@ -1,0 +1,8 @@
+INFO Application started
+INFO User login successful
+WARNING Disk usage high
+ERROR Database connection failed
+ERROR Timeout occurred
+INFO Request processed
+WARNING Memory threshold nearing
+ERROR Service unavailable
